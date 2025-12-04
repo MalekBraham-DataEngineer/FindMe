@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Find My Friend</string>
+
+    <!-- Main Activity -->
+    <string name="find_your_friends">Find Your Friends in One Click</string>
+    <string name="me">Me</string>
+    <string name="my_friends">My Friends</string>
+
+    <!-- My Profile Activity -->
+    <string name="my_profile">My Profile</string>
+    <string name="name">Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="change_image">Change Image</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="select_picture">Select Picture</string>
+
+    <!-- Friends List Activity -->
+    <string name="friends_list">My Friends</string>
+    <string name="add_new_friend">Add New Friend</string>
+    <string name="no_friends_yet">No friends yet. Add your first friend!</string>
+
+    <!-- Add/Edit Friend Activity -->
+    <string name="add_friend">Add Friend</string>
+    <string name="edit_friend">Edit Friend</string>
+    <string name="enter_name">Enter name</string>
+    <string name="enter_phone">Enter phone number</string>
+    <string name="save_friend">Save Friend</string>
+    <string name="friend_saved">Friend saved</string>
+    <string name="friend_deleted">Friend deleted</string>
+
+    <!-- Request Location Activity -->
+    <string name="request_location">Request Location</string>
+    <string name="request_location_from">Request location from %s</string>
+    <string name="send_location_request">Send Location Request</string>
+    <string name="waiting_for_response">Waiting for Response</string>
+    <string name="waiting_for_location">Waiting for %s to share location...</string>
+    <string name="location_request_sent">Location request sent to %s</string>
+    <string name="sms_permission_required">SMS permission required</string>
+
+    <!-- Send Location Activity -->
+    <string name="send_my_location">Send My Location</string>
+    <string name="location_sent">Location sent</string>
+    <string name="unable_to_get_location">Unable to get location</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_denied">Location permission denied</string>
+
+    <!-- SMS Messages -->
+    <string name="location_request_message">FINDME_REQUEST:Please share your location</string>
+    <string name="location_response_prefix">FINDME_LOCATION:</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Location Requests</string>
+    <string name="notification_channel_description">Notifications for location requests</string>
+    <string name="location_request_notification_title">Location Request</string>
+    <string name="location_request_notification_text">%s wants to know your location</string>
+</resources>
